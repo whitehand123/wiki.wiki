@@ -1,1 +1,0 @@
-https://github.com/whitehand123/wiki.wiki.git
